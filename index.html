@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <!-- Tailwind CSS CDN para rápida estilização e responsividade -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Fonte Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Ligação ao ficheiro CSS separado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="flex flex-col items-center justify-between p-4 sm:p-8 text-gray-800 selection:bg-purple-200">
+
+    <!-- Conteúdo Centralizado Principal -->
+    <main class="w-full max-w-2xl my-auto flex flex-col items-center">
+
+        <!-- Cabeçalho Fixo (Avatar + Nome + Subtítulo) -->
+        <header class="flex flex-col items-center text-center mb-8">
+            <!-- Avatar Circular -->
+            <div class="relative w-28 h-28 sm:w-32 sm:h-32 mb-4 rounded-full p-1 bg-white shadow-lg overflow-hidden transition-transform hover:scale-105">
+                <img src="perfil.jpg" 
+                     alt="Foto de Perfil" 
+                     class="w-full h-full object-cover rounded-full"
+                     onerror="this.src='https://placehold.co/200x200/e0c3fc/6b21a8?text=Avatar'">
+            </div>
+            
+            <!-- Nome e Subtítulo -->
+            <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900 mb-1">
+                Sarah Nivea
+            </h1>
+            <p class="text-sm sm:text-base font-medium text-purple-900/70">
+                Desenvolvedora Front-end do Programa Trilhas
+            </p>
+        </header>
+
+        <!-- SEÇÃO 1: PÁGINA INICIAL -->
+        <section id="home" class="page-section active flex-col w-full max-w-md gap-4">
+            <button onclick="navigateTo('sobre')" class="glass-btn w-full py-3.5 px-6 rounded-2xl text-center font-medium text-gray-800 text-sm sm:text-base cursor-pointer">
+                Sobre mim
+            </button>
+            <button onclick="navigateTo('projetos')" class="glass-btn w-full py-3.5 px-6 rounded-2xl text-center font-medium text-gray-800 text-sm sm:text-base cursor-pointer">
+                Veja meus projetos
+            </button>
+            <a href="https://drive.google.com/drive/u/1/folders/1EQvb5aiU-9DwyQRlxnUMmZYe_rDjTShm" target="_blank" rel="noopener noreferrer" class="glass-btn w-full py-3.5 px-6 rounded-2xl text-center font-medium text-gray-800 text-sm sm:text-base cursor-pointer block"> 
+                Veja meus certificados 
+            </a>
+        </section>
+
+        <!-- SEÇÃO 2: VEJA MEUS PROJETOS -->
+        <section id="projetos" class="page-section flex-col w-full items-center">
+            <!-- Grid 2x2 de Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full mb-6">
+                <!-- Card 1 -->
+                <div class="glass-card rounded-xl p-3 flex flex-col justify-between">
+                    <div class="checkerboard w-full h-32 rounded-lg border border-gray-200/60 mb-3 flex items-center justify-center text-gray-400 text-xs">
+                        Mockup Projeto 1
+                    </div>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="glass-btn text-xs font-semibold py-2 px-3 rounded-lg flex items-center justify-between text-purple-900 hover:text-purple-950">
+                        <span>Acessar projeto</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="glass-card rounded-xl p-3 flex flex-col justify-between">
+                    <div class="checkerboard w-full h-32 rounded-lg border border-gray-200/60 mb-3 flex items-center justify-center text-gray-400 text-xs">
+                        Mockup Projeto 2
+                    </div>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="glass-btn text-xs font-semibold py-2 px-3 rounded-lg flex items-center justify-between text-purple-900 hover:text-purple-950">
+                        <span>Acessar projeto</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="glass-card rounded-xl p-3 flex flex-col justify-between">
+                    <div class="checkerboard w-full h-32 rounded-lg border border-gray-200/60 mb-3 flex items-center justify-center text-gray-400 text-xs">
+                        Mockup Projeto 3
+                    </div>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="glass-btn text-xs font-semibold py-2 px-3 rounded-lg flex items-center justify-between text-purple-900 hover:text-purple-950">
+                        <span>Acessar projeto</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="glass-card rounded-xl p-3 flex flex-col justify-between">
+                    <div class="checkerboard w-full h-32 rounded-lg border border-gray-200/60 mb-3 flex items-center justify-center text-gray-400 text-xs">
+                        Mockup Projeto 4
+                    </div>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="glass-btn text-xs font-semibold py-2 px-3 rounded-lg flex items-center justify-between text-purple-900 hover:text-purple-950">
+                        <span>Acessar projeto</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Botão de Voltar -->
+            <button onclick="navigateTo('home')" class="glass-btn text-xs font-medium py-2 px-5 rounded-full flex items-center gap-2 text-gray-700 hover:text-gray-900 cursor-pointer">
+                <i class="fa-solid fa-arrow-left"></i>
+                Voltar para o início
+            </button>
+        </section>
+
+        <!-- SEÇÃO 3: SOBRE MIM -->
+        <section id="sobre" class="page-section flex-col w-full items-center">
+            <div class="glass-card p-6 sm:p-8 rounded-2xl max-w-xl text-center mb-6">
+                <p class="text-sm sm:text-base leading-relaxed text-gray-700">
+                    Olá! Sou Sarah Nivea De Jesus Rocha, faço parte do curso Trilhas de Desenvolvimento Front-end, aprendendo e aprimorando através do aprendizado contínuo e desafios práticos.
+                </p>
+            </div>
+
+            <!-- Botão de Voltar -->
+            <button onclick="navigateTo('home')" class="glass-btn text-xs font-medium py-2 px-5 rounded-full flex items-center gap-2 text-gray-700 hover:text-gray-900 cursor-pointer">
+                <i class="fa-solid fa-arrow-left"></i>
+                Voltar para o início
+            </button>
+        </section>      
+    </main>
+
+    <!-- Rodapé Fixo com Redes Sociais -->
+    <footer class="mt-8 mb-2 flex items-center justify-center gap-5 text-gray-800">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" title="GitHub" class="hover:text-purple-700 transition-colors text-xl">
+            <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" title="LinkedIn" class="hover:text-purple-700 transition-colors text-xl">
+            <i class="fa-brands fa-linkedin"></i>
+        </a>
+    </footer>
+
+    <!-- Ligação ao ficheiro JavaScript separado -->
+    <script src="script.js"></script>
+</body>
+</html>

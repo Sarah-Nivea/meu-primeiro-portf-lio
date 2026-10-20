@@ -1,0 +1,59 @@
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    /* Fundo gradiente fluido pastel combinando com o exemplo */
+    background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 50%, #fbc2eb 100%);
+    background-attachment: fixed;
+}
+
+/* Animação suave para troca de telas */
+.page-section {
+    display: none;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.page-section.active {
+    display: flex;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Botões em formato pill com estilo translúcido / glassmorphism suave */
+.glass-btn {
+    background: rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(192, 132, 252, 0.4);
+    box-shadow: 0 4px 15px rgba(168, 85, 247, 0.08);
+    transition: all 0.3s ease;
+}
+
+.glass-btn:hover {
+    background: rgba(255, 255, 255, 0.75);
+    border-color: rgba(168, 85, 247, 0.6);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(168, 85, 247, 0.15);
+}
+
+/* Card dos projetos e certificados */
+.glass-card {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 8px 24px rgba(149, 157, 165, 0.1);
+}
+
+/* Padrão quadriculado transparente para o placeholder de projetos */
+.checkerboard {
+    background-color: #ffffff;
+    background-image: 
+        linear-gradient(45deg, #f0f0f0 25%, transparent 25%), 
+        linear-gradient(-45deg, #f0f0f0 25%, transparent 25%), 
+        linear-gradient(45deg, transparent 75%, #f0f0f0 75%), 
+        linear-gradient(-45deg, transparent 75%, #f0f0f0 75%);
+    background-size: 20px 20px;
+    background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+}
